@@ -172,6 +172,7 @@ The papers are organized along complementary dimensions including transformation
 
 #### Universal / Generalist Registration Models
 * [MICCAI 2024] uniGradICON: A Foundation Model for Medical Image Registration [[pdf]](https://arxiv.org/abs/2403.05780) [[code]](https://github.com/uncbiag/uniGradICON)
+* [MedIA 2026] uniGradICON: A generalizable and transferable foundation model for medical image registration [[pdf]](https://www.sciencedirect.com/science/article/abs/pii/S1361841526004792) [[code]](https://github.com/uncbiag/uniGradICON)
 * [Arxiv 2024] UniMo: Universal Motion Correction For Medical Images without Network Retraining [[pdf]](https://arxiv.org/abs/2409.14204) [[code]](https://github.com/IntelligentImaging/UNIMO/)
 * [ICLR 2025] Learning General-purpose Biomedical Volume Representations using Randomized Synthesis [[pdf]](https://arxiv.org/abs/2411.02372)[[code]](https://github.com/neel-dey/anatomix)
 * [MELBA 2025] BrainMorph: A Foundational Keypoint Model for Robust and Flexible Brain MRI Registration [[pdf]](https://arxiv.org/abs/2405.14019v3)[[code]](https://github.com/alanqrwang/brainmorph)
@@ -187,6 +188,7 @@ The papers are organized along complementary dimensions including transformation
 * [IPMI 2025] Medical Image Registration Meets Vision Foundation Model: Prototype Learning and Contour Awareness [[pdf]](https://arxiv.org/pdf/2502.11440)[[code]](https://github.com/HaoXu0507/IPMI25-SAM-Assisted-Registration)
 * [MICCAI 2025] Guiding Registration with Emergent Similarity from Pre-Trained Diffusion Models [[pdf]](https://arxiv.org/pdf/2506.02419)[[code]](https://github.com/uncbiag/dgir)
 * [MICCAI 2026] FSE-Reg: Enhancing 3D Deformable Registration with Frozen Large-Scale Pre-trained Segmentation Encoders [[code]](https://github.com/alibaba-damo-academy/FSE-Reg)
+* [TMI 2026] SAMReg: SAM-enabled Image Registration with ROI-based Correspondence [[pdf]](https://ieeexplore.ieee.org/document/11693048)
 
 ### 4. Registration Quality Assessment
 * [MedIA 2019] Quantitative error prediction of medical image registration using regression forests [[pdf]](https://arxiv.org/abs/1905.07624)
