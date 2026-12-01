@@ -92,6 +92,7 @@ The papers are organized along complementary dimensions including transformation
 * [ECCV 2024] NePhi: Neural Deformation Fields for Approximately Diffeomorphic Medical Image Registration [[pdf]](https://arxiv.org/abs/2309.07322) [[code]](https://github.com/uncbiag/NePhi)
 * [MELBA 2024] SITReg: Multi-resolution architecture for symmetric, inverse consistent, and topology preserving image registration [[pdf]](https://arxiv.org/abs/2303.10211) [[code]](https://github.com/honkamj/SITReg?tab=readme-ov-file)
 * [CVPR 2025] CARL: A Framework for Equivariant Image Registration [[pdf]](https://arxiv.org/pdf/2405.16738)
+* [TMI 2026] Biomechanics-Informed Non-Rigid Medical Image Registration With Elasticity Theories [[pdf]](https://ieeexplore.ieee.org/abstract/document/11408095)
 * [CVPR 2026] Learning Diffeomorphism for Medical Image Registration with Time-Embedded Architectures Using Semigroup Regularization [[pdf]](https://openaccess.thecvf.com/content/CVPR2026/papers/Matinkia_Learning_Diffeomorphism_for_Medical_Image_Registration_with_Time-Embedded_Architectures_Using_CVPR_2026_paper.pdf) [[code]](https://mattkia.github.io/SGDIR/)
 
 #### Composite / Affine-to-Deformable Registration
@@ -101,6 +102,7 @@ The papers are organized along complementary dimensions including transformation
 * [MICCAI 2021] SAME: Deformable Image Registration based on Self-supervised Anatomical Embeddings [[pdf]](https://arxiv.org/abs/2109.11572) [[code]](https://github.com/alibaba-damo-academy/same)
 * [MICCAI 2023] Non-iterative Coarse-to-Fine Transformer Networks for Joint Affine and Deformable Image Registration [[pdf]](https://arxiv.org/abs/2307.03421) [[code]](https://github.com/MungoMeng/Registration-NICE-Trans)
 * [Arxiv 2023] SAME++: Deformable Image Registration based on Self-supervised Anatomical Embeddings [[pdf]](https://doi.org/10.48550/arXiv.2311.14986) [[code]](https://github.com/alibaba-damo-academy/same)
+* [TMI 2026]] Neural Optimization for Image Registration via Joint Modeling of Global Affine and Local Deformation Transformations [[pdf]](https://ieeexplore.ieee.org/document/11495235)
 
 ### 2. Learning Methods
 
@@ -177,6 +179,7 @@ The papers are organized along complementary dimensions including transformation
 * [ICLR 2025] Learning General-purpose Biomedical Volume Representations using Randomized Synthesis [[pdf]](https://arxiv.org/abs/2411.02372)[[code]](https://github.com/neel-dey/anatomix)
 * [MELBA 2025] BrainMorph: A Foundational Keypoint Model for Robust and Flexible Brain MRI Registration [[pdf]](https://arxiv.org/abs/2405.14019v3)[[code]](https://github.com/alanqrwang/brainmorph)
 * [MICCAI 2025] PromptReg: Universal Medical Image Registration via Task Prompt Learning and Domain Knowledge Transfer [[pdf]](https://papers.miccai.org/miccai-2025/paper/1233_paper.pdf)[[code]](https://github.com/xiehousheng/PromptReg)
+* [[TMI 2026]] CIM-VTP: Correlation-Guided Image Modeling With Visual-Textual Task Prompt for Universal Medical Image Registration [[pdf]](https://ieeexplore.ieee.org/document/11511377)
 * [ICLR 2026] Unified Brain Surface and Volume Registration [[pdf]](https://arxiv.org/pdf/2512.19928v1)[[code]](https://github.com/mabulnaga/neuralign)
 * [TCSVT 2026] UniReg: Conditional Unified Model for Medical Image Registration [[pdf]](https://arxiv.org/pdf/2503.12868v2) [[code]](https://github.com/Alison-brie/UniReg)
 
