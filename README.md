@@ -192,6 +192,7 @@ The papers are organized along complementary dimensions including transformation
 * [MICCAI 2025] Guiding Registration with Emergent Similarity from Pre-Trained Diffusion Models [[pdf]](https://arxiv.org/pdf/2506.02419)[[code]](https://github.com/uncbiag/dgir)
 * [MICCAI 2026] FSE-Reg: Enhancing 3D Deformable Registration with Frozen Large-Scale Pre-trained Segmentation Encoders [[code]](https://github.com/alibaba-damo-academy/FSE-Reg)
 * [TMI 2026] SAMReg: SAM-enabled Image Registration with ROI-based Correspondence [[pdf]](https://ieeexplore.ieee.org/document/11693048)
+* [TMI 2026] Masked Position Modeling as a Pre-Training Strategy for Foundational Deformable Image Registration Models [[pdf]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11754026)
 
 ### 4. Registration Quality Assessment
 * [MedIA 2019] Quantitative error prediction of medical image registration using regression forests [[pdf]](https://arxiv.org/abs/1905.07624)
@@ -222,6 +223,7 @@ The papers are organized along complementary dimensions including transformation
 * [CVPR 2023] Indescribable Multi-modal Spatial Evaluator [[pdf]](https://openaccess.thecvf.com/content/CVPR2023/papers/Kong_Indescribable_Multi-Modal_Spatial_Evaluator_CVPR_2023_paper.pdf) [[code]](https://github.com/Kid-Liet/IMSE)
 * [CVPR 2024] Modality-Agnostic Structural Image Representation Learning for Deformable Multi-Modality Medical Image Registration [[pdf]](https://arxiv.org/abs/2402.18933)
 * [MICCAI 2025] Mono-Modalizing Extremely Heterogeneous Multi-Modal Medical Image Registration [[pdf]](https://arxiv.org/abs/2506.15596) [[code]](https://github.com/MICV-yonsei/M2M-Reg)
+* [TMI 2025] CASHNet: Context-Aware Semantics-Driven Hierarchical Network for Hybrid Diffeomorphic CT-CBCT Image Registration [[pdf]](https://ieeexplore.ieee.org/document/11153997) [[code]](https://github.com/xiaorugao999/CASHNet)
 
 #### 2D–3D Registration
 * [MICCAI 2020] Fluid Registration Between Lung CT and Stationary Chest Tomosynthesis Images [[pdf]](https://arxiv.org/abs/2203.04958) [[code]](https://github.com/uncbiag/2D3DFluidReg)
@@ -253,6 +255,7 @@ The papers are organized along complementary dimensions including transformation
 * [MedIA 2024] SUGAR: Spherical ultrafast graph attention framework for cortical surface registration [[pdf]](https://www.sciencedirect.com/science/article/pii/S1361841524000471) [[code]](https://github.com/pBFSLab/SUGAR)
 * [MedIA 2024] Longitudinally consistent registration and parcellation of cortical surfaces using semi-supervised learning [[pdf]](https://www.sciencedirect.com/science/article/abs/pii/S136184152400118X) [[code]](https://github.com/BRAIN-Lab-UNC/LongitudinalJointRegParc)
 * [MedIA 2024] JOSA: Joint surface-based registration and atlas construction of brain geometry and function [[pdf]](https://arxiv.org/pdf/2311.08544) [[code]](https://voxelmorph.net)
+* [MedIA 2026] JParc: Joint cortical surface parcellation with registration [[pdf]](https://arxiv.org/pdf/2512.22485)
 
 
 ### 6. Registration-Enabled Medical Image Analysis
