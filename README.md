@@ -354,3 +354,4 @@ This section collects publicly available datasets commonly used in medical image
  - [DeedsBCV](https://github.com/mattiaspaul/deedsBCV)
  - [Elastix](https://github.com/SuperElastix/elastix)
  - [FireANTs (GPU)](https://github.com/rohitrango/fireants)
+- [SimpleITK](https://github.com/SimpleITK/SimpleITK) - Simplified layer built on ITK for image registration, segmentation, and analysis.
